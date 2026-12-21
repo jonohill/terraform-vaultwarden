@@ -1,4 +1,4 @@
-FROM vaultwarden/server:1.37.5-alpine
+FROM vaultwarden/server:1.38.0-alpine
 
 RUN apk add --no-cache bash
 
